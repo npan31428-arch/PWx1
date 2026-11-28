@@ -2,12 +2,9 @@ services:
   - type: web
     name: pw-playwright
     runtime: docker
-    plan: starter
-    region: oregon
+    plan: free          # 👈 यहाँ free कर दिया
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
     envVars:
       - key: PW_TOKEN
-        sync: false
-      - key: PORT
-        value: 10000
+        sync: false     # इसे Render के डैशबोर्ड में अलग से डालेंगे
